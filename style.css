@@ -29,11 +29,21 @@ body {
     display: flex;
     margin-right: 30px;
 }
-
+.menu a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -5px;
+    width: 0;
+    height: 2px;
+    background: #00B8D9;
+    transition: 0.3s ease;
+}
 a {
     text-decoration: none;
     color: #CBD5E1;
     font-size: 20px;
+    position: relative;
 }
 
 img {
@@ -1276,4 +1286,11 @@ img {
 
 ::-webkit-scrollbar-thumb:hover {
     background: #22D3EE;
+}
+.menu a.active {
+    color: #22D3EE;
+}
+
+.menu a.active::after {
+    width: 100%;
 }

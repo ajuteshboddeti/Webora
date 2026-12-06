@@ -1261,3 +1261,19 @@ img {
     }
 
 }
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #050C1A;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #00B8D9;
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #22D3EE;
+}
